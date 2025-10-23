@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Management Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">🏥 Hospital Management</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="{% url 'home' %}" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="{% url 'patient_list' %}" class="nav-link">Patients</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Doctors</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Appointments</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Reports</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Section -->
+  <div class="container mt-5">
+    <div class="text-center mb-4">
+      <h2>Welcome to Hospital Management System</h2>
+      <p class="text-muted">Easily manage patients, doctors, appointments, and reports all in one place.</p>
+    </div>
+
+    <div class="row">
+      <!-- Patients Card -->
+      <div class="col-md-3">
+        <div class="card shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">👨‍⚕️ Patients</h5>
+            <p class="card-text">View, add, and manage patient records efficiently.</p>
+            <a href="{% url 'patient_list' %}" class="btn btn-primary">Manage Patients</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doctors Card -->
+      <div class="col-md-3">
+        <div class="card shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">🩺 Doctors</h5>
+            <p class="card-text">View all registered doctors and their specialties.</p>
+            <a href="#" class="btn btn-success">View Doctors</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Appointments Card -->
+      <div class="col-md-3">
+        <div class="card shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">📅 Appointments</h5>
+            <p class="card-text">Schedule and track patient appointments with doctors.</p>
+            <a href="#" class="btn btn-warning">Manage Appointments</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reports Card -->
+      <div class="col-md-3">
+        <div class="card shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">📊 Reports</h5>
+            <p class="card-text">Generate reports on patients, doctors, and appointments.</p>
+            <a href="#" class="btn btn-danger">View Reports</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center mt-5 text-muted">
+    <p>&copy; {{ now|date:"Y" }} Hospital Management System. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

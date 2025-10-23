@@ -25,7 +25,13 @@ SECRET_KEY = "django-insecure-nal109dr)&8lc&8#+glhb^ldqf1l&*jfs29^a_3d__i6xsh05s
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['localhost', '127.0.0.1', '.app.github.dev']
+CSRF_TRUSTED_ORIGINS = [
+    'https://localhost:8000',
+    'https://127.0.0.1:8000',
+    'https://rhodandwiga-hospital-management-system-*.app.github.dev',
+]
+
 
 
 # Application definition
